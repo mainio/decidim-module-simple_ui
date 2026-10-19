@@ -71,6 +71,9 @@ module Decidim
           Decidim::MapCell.include(
             Decidim::SimpleUi::MapCellExtensions
           )
+          Decidim::FooterTopicsCell.include(
+            Decidim::SimpleUi::FooterTopicsCellExtensions
+          )
 
           # Controller extensions
           Decidim::ApplicationController.include(
