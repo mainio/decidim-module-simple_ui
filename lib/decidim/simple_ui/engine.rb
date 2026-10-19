@@ -77,6 +77,9 @@ module Decidim
           Decidim::CardLCell.include(
             Decidim::SimpleUi::CardLCellExtensions
           )
+          Decidim::FooterTopicsCell.include(
+            Decidim::SimpleUi::FooterTopicsCellExtensions
+          )
 
           # Controller extensions
           Decidim::HomepageController.include(
