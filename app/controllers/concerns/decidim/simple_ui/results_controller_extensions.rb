@@ -12,7 +12,7 @@ module Decidim
           @results ||= begin
             parent_id = params[:parent_id].presence
             search.result.where(
-              parent_id: [parent_id] + Decidim::Accountability::Result.where(parent_id:).pluck(:id)
+              parent_id: [parent_id] + Decidim::Accountability::Result.where(component: current_component, parent_id:).pluck(:id)
             ).page(params[:page]).per(params[:per_page] || 25)
           end
         end
