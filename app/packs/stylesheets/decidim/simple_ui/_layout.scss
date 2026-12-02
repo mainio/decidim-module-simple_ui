@@ -1,3 +1,7 @@
+body {
+  @apply min-w-80 overflow-x-hidden;
+}
+
 header {
   .main-bar {
     @apply flex grid-cols-none;
