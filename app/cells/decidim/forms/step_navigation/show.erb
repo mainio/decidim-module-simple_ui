@@ -1,6 +1,6 @@
 <div class="form-general-submit answer-questionnaire__submit">
   <% if !first_step? %>
-    <button type="button" class="button button__lg button__text-secondary" data-controller="toggle" data-toggle-toggle-value="<%= [previous_step_dom_id, current_step_dom_id].join(" ") %>" data-survey-buttons>
+    <button type="button" class="button button__lg button__text-primary" data-controller="toggle" data-toggle-toggle-value="<%= [previous_step_dom_id, current_step_dom_id].join(" ") %>" data-survey-buttons>
       <%= icon "arrow-left-line", class: "fill-current" %>
       <%= t("decidim.forms.step_navigation.show.back") %>
     </button>

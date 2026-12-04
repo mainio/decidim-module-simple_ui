@@ -1,0 +1,9 @@
+.activity {
+  &__content {
+    > div:first-child {
+      a {
+        @apply text-primary font-semibold hover:underline;
+      }
+    }
+  }
+}

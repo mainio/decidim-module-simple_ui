@@ -1,0 +1,5 @@
+.statistic {
+  &__container {
+    @apply grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] md:grid-cols-3 lg:grid-cols-4 gap-4;
+  }
+}

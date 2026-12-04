@@ -12,6 +12,7 @@
 @use "stylesheets/decidim/simple_ui/forms";
 @use "stylesheets/decidim/simple_ui/filters";
 @use "stylesheets/decidim/simple_ui/accordion";
+@use "stylesheets/decidim/simple_ui/activity";
 @use "stylesheets/decidim/simple_ui/authentication";
 @use "stylesheets/decidim/simple_ui/comments";
 @use "stylesheets/decidim/simple_ui/content_blocks";
@@ -24,4 +25,7 @@
 @use "stylesheets/decidim/simple_ui/datepicker";
 @use "stylesheets/decidim/simple_ui/admin";
 @use "stylesheets/decidim/simple_ui/links";
-@use "stylesheets/decidim/simple_ui/home";
+@use "stylesheets/decidim/simple_ui/login";
+@use "stylesheets/decidim/simple_ui/statistics";
+@use "stylesheets/decidim/simple_ui/flash";
+@use "stylesheets/decidim/simple_ui/author";

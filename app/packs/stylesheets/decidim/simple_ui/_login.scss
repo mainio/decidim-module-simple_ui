@@ -1,0 +1,11 @@
+.login {
+  &__info {
+    @apply prose-a:text-primary;
+  }
+
+  &__links {
+    a {
+      @apply text-primary;
+    }
+  }
+}

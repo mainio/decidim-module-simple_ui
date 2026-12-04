@@ -37,3 +37,9 @@
     }
   }
 }
+
+.form__wrapper {
+  &-checkbox-label {
+    @apply prose-a:text-primary;
+  }
+}

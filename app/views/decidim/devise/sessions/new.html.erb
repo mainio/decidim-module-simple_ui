@@ -21,7 +21,7 @@
     <% if current_organization.enabled_omniauth_providers.any? %>
       <div class="flex flex-col accordion" data-controller="accordion">
         <div class="accordion-trigger text-center text-lg">
-          <button id="accordion-trigger-login" class="button button__text-secondary" data-controls="accordion-panel-login" data-open="<%= resource.email.present? %>">
+          <button id="accordion-trigger-login" class="button button__text-primary" data-controls="accordion-panel-login" data-open="<%= resource.email.present? %>">
             <span><%= t("devise.shared.credentials.login") %></span>
             <span>
               <%= icon "arrow-down-s-line", class: "accordion-trigger-arrow" %>

@@ -11,6 +11,12 @@ module Decidim
                            .map { |identity| present(identity.author) }
                            .grep_v(Decidim::NilPresenter)
         end
+
+        def display_link(text, css_class: "")
+          link_to(text, "#",
+                  class: "text-sm font-semibold text-primary inline-block #{css_class}",
+                  data: { "dialog-open": "likesModal-#{model.id}" })
+        end
       end
     end
   end

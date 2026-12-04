@@ -1,0 +1,11 @@
+.flash {
+  &__message {
+    a:not(.button) {
+      @apply text-primary;
+
+      svg {
+        @apply text-primary;
+      }
+    }
+  }
+}
