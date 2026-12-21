@@ -4,7 +4,7 @@
   <% actions_rendered = true %>
 
   <section class="layout-aside__section layout-aside__buttons text-center">
-    <%= cell "decidim/meetings/join_meeting_button", meeting, show_remaining_slots: true %>
+    <%= cell "decidim/meetings/join_meeting_button", meeting, show_remaining_slots: true, hide_modal: local_assigns[:hide_modal] %>
   </section>
 <% end %>
 
@@ -64,8 +64,8 @@
 
 <div class="component-background-color">
   <div class="record-action-container">  <%= cell "decidim/meetings/cancel_registration_meeting_button", meeting %>
-    <%= cell "decidim/share_widget", meeting %>
-    <%= cell "decidim/report_button", meeting, button_classes: "button button__lg button__transparent-secondary" %>
+    <%= cell "decidim/share_widget", meeting, hide_modal: local_assigns[:hide_modal] %>
+    <%= cell "decidim/report_button", meeting, button_classes: "button button__lg button__transparent-secondary", only_button: true %>
     <%= cell "decidim/comments_button", nil %>
   </div>
 </div>
