@@ -1,5 +1,6 @@
 .card__details {
   @apply component-background-color p-2 flex flex-row-reverse gap-4 justify-between items-center md:justify-center md:flex-col md:items-center;
+  @apply md:w-64 md:shrink-0;
 
   &__info {
     @apply flex flex-col text-center gap-2;
